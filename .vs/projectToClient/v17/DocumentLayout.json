@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\c\u002B\u002B\\projectToClient\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D691F1CD-2622-4828-8726-81740E287734}|projectToClient\\projectToClient.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\c\u002B\u002B\\projecttoclient\\projecttoclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D691F1CD-2622-4828-8726-81740E287734}|projectToClient\\projectToClient.csproj|solutionrelative:projecttoclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D691F1CD-2622-4828-8726-81740E287734}|projectToClient\\projectToClient.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\c\u002B\u002B\\projecttoclient\\projecttoclient\\projecttoclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D691F1CD-2622-4828-8726-81740E287734}|projectToClient\\projectToClient.csproj|solutionrelative:projecttoclient\\projecttoclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "projectToClient",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\c\u002B\u002B\\projectToClient\\projectToClient\\projectToClient.csproj",
+              "RelativeDocumentMoniker": "projectToClient\\projectToClient.csproj",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\c\u002B\u002B\\projectToClient\\projectToClient\\projectToClient.csproj",
+              "RelativeToolTip": "projectToClient\\projectToClient.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T15:19:30.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\c\u002B\u002B\\projectToClient\\projectToClient\\Program.cs",
+              "RelativeDocumentMoniker": "projectToClient\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\c\u002B\u002B\\projectToClient\\projectToClient\\Program.cs",
+              "RelativeToolTip": "projectToClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T20:18:30.122Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

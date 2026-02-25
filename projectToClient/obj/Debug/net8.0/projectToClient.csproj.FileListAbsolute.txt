@@ -1,0 +1,14 @@
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\bin\Debug\net8.0\projectToClient.exe
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\bin\Debug\net8.0\projectToClient.deps.json
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\bin\Debug\net8.0\projectToClient.runtimeconfig.json
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\bin\Debug\net8.0\projectToClient.dll
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\bin\Debug\net8.0\projectToClient.pdb
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\projectToClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\projectToClient.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\projectToClient.AssemblyInfo.cs
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\projectToClient.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\projectToClient.dll
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\refint\projectToClient.dll
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\projectToClient.pdb
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\projectToClient.genruntimeconfig.cache
+C:\Users\user1\Documents\שעורי תכנות דיני\c++\projectToClient\projectToClient\obj\Debug\net8.0\ref\projectToClient.dll
